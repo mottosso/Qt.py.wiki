@@ -2,7 +2,7 @@ This reference page shows the members for each binding with minimal filtering. T
 
 This page represents the common members for `Qt.py==1.4.*`.
 
-The PyQt4 4.11.4 py-2.7.11, PyQt5 5.6 py-2.7.11, PySide 1.2.4 py-2.7.11, PySide2 2.0.0~alpha0 py-2.7.11 were generated from the compiled versions in the docker images. The others are generated from the latest pip install when generated.
+The PyQt4 4.11.4 py-2.7.11, PyQt5 5.6 py-2.7.11, PySide 1.2.4 py-2.7.11, PySide2 2.0.0~alpha0 py-2.7.11 were generated from the compiled versions in the [docker images](https://github.com/mottosso/Qt.py/blob/eff9e499c3bcbf8ce346c50f20dcf064723c7baa/DOCKER.md). The others are generated from the latest pip install when generated.
 
 # QAxContainer
 
