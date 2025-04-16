@@ -1,5 +1,7 @@
 This reference page shows the members for each binding with minimal filtering. This can be used to find why a member is not included in Qt.py's [common members](https://github.com/mottosso/Qt.py?tab=readme-ov-file#subset-or-common-members). The Potentially Misplaced column shows any other modules that have a member with the same name. For example `QSvgWidget` was moved to `QtSvgWidgets` in PySide6 and PyQt6 but for the other bindings it was in `QtSvg`.
 
+This page represents the common members for `Qt.py==1.4.*`.
+
 The PyQt4 4.11.4 py-2.7.11, PyQt5 5.6 py-2.7.11, PySide 1.2.4 py-2.7.11, PySide2 2.0.0~alpha0 py-2.7.11 were generated from the compiled versions in the docker images. The others are generated from the latest pip install when generated.
 
 # QAxContainer
